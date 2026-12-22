@@ -1,0 +1,6 @@
+{
+  "name": "Clearpage Website Analyzer",
+  "description": "Audit public websites for clarity, SEO, UX, and conversion using live URL context analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
